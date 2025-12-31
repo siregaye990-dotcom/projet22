@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<!--[if lt IE 7 ]> <html id="ie6" lang="fr-FR" class="lteie9 lteie8 lteie7 lteie6 ie6 no-js"> <![endif]-->
+<!--[if IE 7 ]>    <html id="ie7" lang="fr-FR" class="lteie9 lteie8 lteie7 ie7 no-js"> <![endif]-->
+<!--[if IE 8 ]>    <html id="ie8" lang="fr-FR" class="lteie9 lteie8 ie8 no-js"> <![endif]-->
+<!--[if IE 9 ]>    <html id="ie9" lang="fr-FR" class="lteie9 ie9 no-js"> <![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--> <html class="no-js" lang="fr-FR"> <!--<![endif]-->
+    <head>
+        <meta charset="UTF-8" />
+
+        <title>Le développement web, c&#039;est quoi ? Le métier de développeur - Net Concept</title>
+
+        <!--  Mobile Viewport Fix -->
+        <meta name="viewport" content="width=device-width; initial-scale=1.0">
+                <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+        <!-- Les favicon et apple-touch-icon.png sont a aller chercher dans le repertoire images/logo (repertoire identité du site) -->
+        <link rel="apple-touch-icon" href="https://www.net-concept.fr/wp-content/uploads/Composant-56-–-2.svg">
+        <link rel="icon" href="">
+        <!--[if IE]><link rel="shortcut icon" href="https://www.net-concept.fr/wp-content/themes/hypnose/images/logo/favicon.ico" /><![endif]-->
+        <!-- or, set /favicon.ico for IE10 win -->
+        <meta name="msapplication-TileColor" content="#f0f0f0">
+        <meta name="msapplication-TileImage" content="https://www.net-concept.fr/wp-content/uploads/Composant-56-–-2.svg">
+
+        <meta name="theme-color" content="#999999" />
+
+        <link rel="profile" href="http://gmpg.org/xfn/11">
+
+                <link rel="pingback" href="https://www.net-concept.fr/wordpress/xmlrpc.php">
+
+        <!--[if lt IE 9]>
+        <script src="https://www.net-concept.fr/wp-content/themes/hypnose/js/html5.js" type="text/javascript"></script>
+        <![endif]-->
+
+        <!-- Vérification de l'activation de Javascript -->
+        <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+
+        <!-- Test version du navigateur pour informer le visiteur des incompatibilités -->
+        <script type="text/javascript">
+            var $buoop = {c: 2};
+            function $buo_f() {
+                var e = document.createElement("script");
+                e.src = "//browser-update.org/update.min.js";
+                document.body.appendChild(e);
+            }
+            ;
+            try {
+                document.addEventListener("DOMContentLoaded", $buo_f, false);
+            } catch (e) {
+                window.attachEvent("onload", $buo_f);
+            }
+        </script>
+
+
+        <!-- eviter lien numero de télephone sur safarie -->
+        <meta name = "format-detection" content = "telephone=no"> 
+
+        
+<!-- MapPress Easy Google Maps Version:2.95.3 (https://www.mappresspro.com) -->
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<meta name="dlm-version" content="5.1.6">
+	<!-- This site is optimized with the Yoast SEO plugin v26.6 - https://yoast.com/wordpress/plugins/seo/ -->
+	<meta name="description" content="Découvrez ce qu&#039;est le développement web et ce que fait un développeur web. Découvrez les différents languages utilisés avec notre guide complet." />
+	<link rel="canonical" href="https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/" />
+	<meta property="og:locale" content="fr_FR" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Le développement web, c&#039;est quoi ? Le métier de développeur - Net Concept" />
+	<meta property="og:description" content="Découvrez ce qu&#039;est le développement web et ce que fait un développeur web. Découvrez les différents languages utilisés avec notre guide complet." />
+	<meta property="og:url" content="https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/" />
+	<meta property="og:site_name" content="Net Concept" />
+	<meta property="article:published_time" content="2020-04-06T11:15:57+00:00" />
+	<meta property="article:modified_time" content="2022-08-30T11:52:26+00:00" />
+	<meta property="og:image" content="https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept.png" />
+	<meta property="og:image:width" content="1920" />
+	<meta property="og:image:height" content="1055" />
+	<meta property="og:image:type" content="image/png" />
+	<meta name="author" content="boivin matthieu" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Écrit par" />
+	<meta name="twitter:data1" content="boivin matthieu" />
+	<meta name="twitter:label2" content="Durée de lecture estimée" />
+	<meta name="twitter:data2" content="8 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/#article","isPartOf":{"@id":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/"},"author":{"name":"boivin matthieu","@id":"https://www.net-concept.fr/#/schema/person/042201295b411cdb8cc54f5e527b2a76"},"headline":"Le développement web, c&rsquo;est quoi ? Le métier de développeur","datePublished":"2020-04-06T11:15:57+00:00","dateModified":"2022-08-30T11:52:26+00:00","mainEntityOfPage":{"@id":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/"},"wordCount":1646,"commentCount":0,"publisher":{"@id":"https://www.net-concept.fr/#organization"},"image":{"@id":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/#primaryimage"},"thumbnailUrl":"https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept.png","articleSection":["Actualités","Développement Web"],"inLanguage":"fr-FR","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/#respond"]}]},{"@type":"WebPage","@id":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/","url":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/","name":"Le développement web, c'est quoi ? Le métier de développeur - Net Concept","isPartOf":{"@id":"https://www.net-concept.fr/#website"},"primaryImageOfPage":{"@id":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/#primaryimage"},"image":{"@id":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/#primaryimage"},"thumbnailUrl":"https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept.png","datePublished":"2020-04-06T11:15:57+00:00","dateModified":"2022-08-30T11:52:26+00:00","description":"Découvrez ce qu'est le développement web et ce que fait un développeur web. Découvrez les différents languages utilisés avec notre guide complet.","breadcrumb":{"@id":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/#breadcrumb"},"inLanguage":"fr-FR","potentialAction":[{"@type":"ReadAction","target":["https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/"]}]},{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/#primaryimage","url":"https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept.png","contentUrl":"https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept.png","width":1920,"height":1055,"caption":"Developpement Web - Agence Web Angers - Wordpress - Net Concept"},{"@type":"BreadcrumbList","@id":"https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://www.net-concept.fr/"},{"@type":"ListItem","position":2,"name":"Le développement web, c&rsquo;est quoi ? Le métier de développeur"}]},{"@type":"WebSite","@id":"https://www.net-concept.fr/#website","url":"https://www.net-concept.fr/","name":"Net Concept","description":"","publisher":{"@id":"https://www.net-concept.fr/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.net-concept.fr/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"fr-FR"},{"@type":"Organization","@id":"https://www.net-concept.fr/#organization","name":"NET CONCEPT","url":"https://www.net-concept.fr/","logo":{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https://www.net-concept.fr/#/schema/logo/image/","url":"https://www.net-concept.fr/wp-content/uploads/logonc192x192.png","contentUrl":"https://www.net-concept.fr/wp-content/uploads/logonc192x192.png","width":192,"height":192,"caption":"NET CONCEPT"},"image":{"@id":"https://www.net-concept.fr/#/schema/logo/image/"}},{"@type":"Person","@id":"https://www.net-concept.fr/#/schema/person/042201295b411cdb8cc54f5e527b2a76","name":"boivin matthieu","image":{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https://www.net-concept.fr/#/schema/person/image/","url":"https://secure.gravatar.com/avatar/8406d47cf424cb6f1c7c9a655e87e793c9a1a5eccdf20a2bca376c84dc550590?s=96&d=mm&r=g","contentUrl":"https://secure.gravatar.com/avatar/8406d47cf424cb6f1c7c9a655e87e793c9a1a5eccdf20a2bca376c84dc550590?s=96&d=mm&r=g","caption":"boivin matthieu"},"sameAs":["http://www.net-concept.fr"],"url":"https://www.net-concept.fr/author/xavier-nuel/"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//ajax.aspnetcdn.com' />
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<link rel='dns-prefetch' href='//use.fontawesome.com' />
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Net Concept &raquo; Flux" href="https://www.net-concept.fr/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Net Concept &raquo; Flux des commentaires" href="https://www.net-concept.fr/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Net Concept &raquo; Le développement web, c&rsquo;est quoi ? Le métier de développeur Flux des commentaires" href="https://www.net-concept.fr/developpement-web/le-developpement-web-cest-quoi/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.net-concept.fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.net-concept.fr%2Fdeveloppement-web%2Fle-developpement-web-cest-quoi%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.net-concept.fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.net-concept.fr%2Fdeveloppement-web%2Fle-developpement-web-cest-quoi%2F&#038;format=xml" />
+<style id='wp-img-auto-sizes-contain-inline-css' type='text/css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='nc_rgpd_cookies-css' href='https://www.net-concept.fr/wp-content/plugins/net-concept-rgpd/includes/plugins/cookies/assets/css/nc-rgpd-cookies.css?ver=1.2.0' type='text/css' media='all' />
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+
+<!-- Note: This combined block library stylesheet (wp-block-library) is used instead of loading separate core block styles because the should_load_separate_core_block_assets filter is returning false. Try loading the URL with ?should_load_separate_core_block_assets=true to restore being able to load block styles on demand and see if there are any issues remaining. -->
+<link rel='stylesheet' id='wp-block-library-css' href='https://www.net-concept.fr/wordpress/wp-includes/css/dist/block-library/style.min.css?ver=a2641d371d735d4eca1c31e5ca4e0b25' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<link rel='stylesheet' id='mappress-css' href='https://www.net-concept.fr/wp-content/plugins/mappress-google-maps-for-wordpress/css/mappress.css?ver=2.95.3' type='text/css' media='all' />
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='font-awesome-css' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css?ver=a2641d371d735d4eca1c31e5ca4e0b25' type='text/css' media='all' />
+<link rel='stylesheet' id='juiz_sps_styles-css' href='https://www.net-concept.fr/wp-content/plugins/juiz-social-post-sharer/skins/5/style.min.css?ver=2.3.4' type='text/css' media='all' />
+<link rel='stylesheet' id='juiz_sps_modal_styles-css' href='https://www.net-concept.fr/wp-content/plugins/juiz-social-post-sharer/assets/css/juiz-social-post-sharer-modal.min.css?ver=2.3.4' type='text/css' media="print" onload="this.onload=null;this.media='all'" /><noscript><link rel="stylesheet" media="all" href="https://www.net-concept.fr/wp-content/plugins/juiz-social-post-sharer/assets/css/juiz-social-post-sharer-modal.min.css?ver=2.3.4"></noscript>
+<link rel='stylesheet' id='sm-style-css' href='https://www.net-concept.fr/wp-content/plugins/wp-show-more/wpsm-style.css?ver=a2641d371d735d4eca1c31e5ca4e0b25' type='text/css' media='all' />
+<link rel='stylesheet' id='search-filter-plugin-styles-css' href='https://www.net-concept.fr/wp-content/plugins/search-filter-pro/public/assets/css/search-filter.min.css?ver=2.5.21' type='text/css' media='all' />
+<link rel='stylesheet' id='grw-public-main-css-css' href='https://www.net-concept.fr/wp-content/plugins/widget-google-reviews/assets/css/public-main.css?ver=a2641d371d735d4eca1c31e5ca4e0b25' type='text/css' media='all' />
+<link rel='stylesheet' id='netconcept-stylesheet-css' href='https://www.net-concept.fr/wp-content/themes/hypnose/css/stylesheet.css?ver=1719569541' type='text/css' media='all' />
+<link rel='stylesheet' id='netconcept-css-css' href='https://www.net-concept.fr/wp-content/themes/hypnose/css/styles.css?ver=1719569541' type='text/css' media='all' />
+<link rel='stylesheet' id='jquery-select2-css' href='https://www.net-concept.fr/wp-content/themes/hypnose/css/select2.min.css?ver=a2641d371d735d4eca1c31e5ca4e0b25' type='text/css' media='all' />
+<link rel='stylesheet' id='jquery-swiper-css' href='https://www.net-concept.fr/wp-content/themes/hypnose/css/swiper.min.css?ver=a2641d371d735d4eca1c31e5ca4e0b25' type='text/css' media='all' />
+<link rel='stylesheet' id='gridpak-css-css' href='https://www.net-concept.fr/wp-content/themes/hypnose/css/gridpak.css?ver=a2641d371d735d4eca1c31e5ca4e0b25' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-pagenavi-css' href='https://www.net-concept.fr/wp-content/plugins/wp-pagenavi/pagenavi-css.css?ver=2.70' type='text/css' media='all' />
+<link rel='stylesheet' id='bfa-font-awesome-css' href='https://use.fontawesome.com/releases/v5.15.4/css/all.css?ver=2.0.3' type='text/css' media='all' />
+<link rel='stylesheet' id='bfa-font-awesome-v4-shim-css' href='https://use.fontawesome.com/releases/v5.15.4/css/v4-shims.css?ver=2.0.3' type='text/css' media='all' />
+<style id='bfa-font-awesome-v4-shim-inline-css' type='text/css'>
+
+			@font-face {
+				font-family: 'FontAwesome';
+				src: url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.eot'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.eot?#iefix') format('embedded-opentype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.woff2') format('woff2'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.woff') format('woff'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.ttf') format('truetype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-brands-400.svg#fontawesome') format('svg');
+			}
+
+			@font-face {
+				font-family: 'FontAwesome';
+				src: url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.eot'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.eot?#iefix') format('embedded-opentype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.woff2') format('woff2'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.woff') format('woff'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.ttf') format('truetype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-solid-900.svg#fontawesome') format('svg');
+			}
+
+			@font-face {
+				font-family: 'FontAwesome';
+				src: url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.eot'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.eot?#iefix') format('embedded-opentype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.woff2') format('woff2'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.woff') format('woff'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.ttf') format('truetype'),
+				url('https://use.fontawesome.com/releases/v5.15.4/webfonts/fa-regular-400.svg#fontawesome') format('svg');
+				unicode-range: U+F004-F005,U+F007,U+F017,U+F022,U+F024,U+F02E,U+F03E,U+F044,U+F057-F059,U+F06E,U+F070,U+F075,U+F07B-F07C,U+F080,U+F086,U+F089,U+F094,U+F09D,U+F0A0,U+F0A4-F0A7,U+F0C5,U+F0C7-F0C8,U+F0E0,U+F0EB,U+F0F3,U+F0F8,U+F0FE,U+F111,U+F118-F11A,U+F11C,U+F133,U+F144,U+F146,U+F14A,U+F14D-F14E,U+F150-F152,U+F15B-F15C,U+F164-F165,U+F185-F186,U+F191-F192,U+F1AD,U+F1C1-F1C9,U+F1CD,U+F1D8,U+F1E3,U+F1EA,U+F1F6,U+F1F9,U+F20A,U+F247-F249,U+F24D,U+F254-F25B,U+F25D,U+F267,U+F271-F274,U+F279,U+F28B,U+F28D,U+F2B5-F2B6,U+F2B9,U+F2BB,U+F2BD,U+F2C1-F2C2,U+F2D0,U+F2D2,U+F2DC,U+F2ED,U+F328,U+F358-F35B,U+F3A5,U+F3D1,U+F410,U+F4AD;
+			}
+		
+/*# sourceURL=bfa-font-awesome-v4-shim-inline-css */
+</style>
+<script type="text/javascript" id="nc_rgpd_cookies-js-extra">
+/* <![CDATA[ */
+var ncRgpdLang = {"reload":"Recharger la page","alertBigScroll":"En continuant de d\u00e9filer,","alertBigClick":"En poursuivant votre navigation,","alertBig":"vous acceptez l'utilisation de services tiers pouvant installer des cookies","alertBigPrivacy":"Ce site utilise des cookies et vous donne le contr\u00f4le sur ce que vous souhaitez activer","alertSmall":"Gestion des services","personalize":"Personnaliser","acceptAll":"OK, tout accepter","rejectAll":"Tout refuser","privacyButton":"Politique de confidentialit\u00e9","close":"Fermer","all":"Pr\u00e9f\u00e9rence pour tous les services","info":"Protection de votre vie priv\u00e9e","disclaimer":"En autorisant ces services tiers, vous acceptez le d\u00e9p\u00f4t et la lecture de cookies et l'utilisation de technologies de suivi n\u00e9cessaires \u00e0 leur bon fonctionnement.","allow":"Autoriser","deny":"Interdire","needed":"Obligatoire","noCookie":"Ce service ne d\u00e9pose aucun cookie.","useCookie":"Ce service peut d\u00e9poser","useCookieCurrent":"Ce service a d\u00e9pos\u00e9","useNoCookie":"Ce service n'a d\u00e9pos\u00e9 aucun cookie.","more":"En savoir plus","source":"Voir le site officiel","credit":"Cookies manager by Net-Concept","fallback":"est d\u00e9sactiv\u00e9.","exempted":"Les cookies de suivi anonymes peuvent \u00eatre autoris\u00e9s par d\u00e9faut. Ils ne permettent pas la collecte de donn\u00e9es personnelles.","mandatory":{"title":"Cookies n\u00e9cessaires","details":"Certains cookies sont n\u00e9cessaires au bon fonctionnement de ce site. Ils ne peuvent pas \u00eatre d\u00e9sactiv\u00e9s."},"ads":{"title":"R\u00e9gies publicitaires","details":"Les r\u00e9gies publicitaires permettent de g\u00e9n\u00e9rer des revenus en commercialisant les espaces publicitaires du site."},"analytic":{"title":"Mesure d'audience","details":"Les services de mesure d'audience permettent de g\u00e9n\u00e9rer des statistiques de fr\u00e9quentation utiles \u00e0 l'am\u00e9lioration du site."},"social":{"title":"R\u00e9seaux sociaux","details":"Les r\u00e9seaux sociaux permettent d'am\u00e9liorer la convivialit\u00e9 du site et aident \u00e0 sa promotion via les partages."},"video":{"title":"Vid\u00e9os","details":"Les services de partage de vid\u00e9o permettent d'enrichir le site de contenu multim\u00e9dia et augmentent sa visibilit\u00e9."},"comment":{"title":"Commentaires","details":"Les gestionnaires de commentaires facilitent le d\u00e9p\u00f4t de vos commentaires et luttent contre le spam."},"support":{"title":"Support","details":"Les services de support vous permettent d'entrer en contact avec l'\u00e9quipe du site et d'aider \u00e0 son am\u00e9lioration."},"api":{"title":"APIs","details":"Les APIs permettent de charger des scripts : g\u00e9olocalisation, moteurs de recherche, traductions, ..."}};
+//# sourceURL=nc_rgpd_cookies-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/plugins/net-concept-rgpd/includes/plugins/cookies/assets/js/nc-rgpd-cookies.min.js?ver=1.2.0" id="nc_rgpd_cookies-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wordpress/wp-includes/js/tinymce/tinymce.min.js?ver=49110-20250317" id="wp-tinymce-root-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wordpress/wp-includes/js/tinymce/plugins/compat3x/plugin.min.js?ver=49110-20250317" id="wp-tinymce-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wordpress/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wordpress/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" defer="defer" src="https://www.net-concept.fr/wp-content/plugins/widget-google-reviews/assets/js/public-main.js?ver=a2641d371d735d4eca1c31e5ca4e0b25" id="grw-public-main-js-js"></script>
+<link rel="https://api.w.org/" href="https://www.net-concept.fr/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.net-concept.fr/wp-json/wp/v2/posts/17038" /><meta name="generator" content="Site Kit by Google 1.168.0" /><link rel="icon" href="https://www.net-concept.fr/wp-content/uploads/favicon-3-64x64.png" sizes="32x32" />
+<link rel="icon" href="https://www.net-concept.fr/wp-content/uploads/favicon-3.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.net-concept.fr/wp-content/uploads/favicon-3.png" />
+<meta name="msapplication-TileImage" content="https://www.net-concept.fr/wp-content/uploads/favicon-3.png" />
+			<script type="text/javascript">
+				ncRgpd.init({
+					"hashtag": "#ncRgpd",
+					/* Ouverture automatique du panel avec le hashtag */
+					"highPrivacy": true,
+					/* désactiver le consentement implicite (en naviguant) ? */
+					"addBtns": true,
+					/* Ajout de boutons pour tout accepter/refuser */
+					"orientation": "bottom",
+					/* position du bandeau */
+					"showAlertSmall": false,
+					/* afficher le petit bandeau en bas à droite ? */
+					"cookieslist": false,
+					/* Afficher la liste des cookies installés ? */
+					"popupTitle": "",
+					"popupContent": "",
+					"privacyUrl": "https://www.net-concept.fr/politique-de-confidentialite/",
+				});
+
+							ncRgpd.services.nc_service_ga_universal_0 = {
+			"key": "nc_service_ga_universal_0",
+			"type": "analytic",
+			"name": "Google Analytics",
+			"uri": "https://support.google.com/analytics/answer/6004245",
+			"usage": "Google Analytics (gtag.js) fait partie des services de mesure d\'audience.<br />Les services de mesure d\'audience permettent de générer des statistiques de fréquentation utiles à l\'amélioration du site.",
+			"needConsent": true,
+			"deactivable": true,
+			"cookies": ['_ga','_gat','__utma','__utmb','__utmc','__utmt','__utmz'],
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n\t\t\t\t<script>\r\n\t\t\t\t    window.ga_is_coming = true;\t\t\r\n\t\t\t\t    window.gtag_is_coming = true;\r\n\t\t\t\t    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){\r\n\t\t\t\t    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),\r\n\t\t\t\t    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)\r\n\t\t\t\t    })(window,document,'script','https:\/\/www.google-analytics.com\/analytics.js','ga');\r\n\t\t\t\t    ga('create', 'UA-839070-10', 'auto');\r\n\t\t\t\t    ga('set', 'anonymizeIp', true);\r\n\t\t\t\t    ga('send', 'pageview');\r\n\t\t\t\t<\/script>\r\n\t\t\t\t";
+			ncRgpd.fallback(['nc_service_ga_universal_0-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "\r\n                                <script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n\t\t\t\t\t\tif( !window.ga_is_coming ) {\r\n\t\t\t\t\t\t\twindow.ga = window.ga || function () {};\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tif( !window.gtag_is_coming ) {\r\n\t\t\t\t\t\t\twindow.gtag = window.gtag || function () {};\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t}, 2000);\r\n                                <\/script>";
+			ncRgpd.fallback(['nc_service_ga_universal_0-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_ga_universal_0');
+
+			ncRgpd.services.nc_service_custom_1 = {
+			"key": "nc_service_custom_1",
+			"type": "ads",
+			"name": "Google Adwords",
+			"uri": "https://www.google.com/settings/ads",
+			"usage": "Google Adwords (conversion) fait partie des services de régie publicitaire.<br />Les régies publicitaire permettent de générer des revenus en commercialisant les espaces publicitaires du site.",
+			"needConsent": true,
+			"deactivable": true,
+			"cookies": false,
+			"js": function() {
+			"use strict";
+			var code_ok = "<!-- Code Google de la balise de remarketing -->\r\n<!--------------------------------------------------\r\nLes balises de remarketing ne peuvent pas \u00eatre associ\u00e9es aux informations personnelles ou plac\u00e9es sur des pages li\u00e9es aux cat\u00e9gories \u00e0 caract\u00e8re sensible. Pour comprendre et savoir comment configurer la balise, rendez-vous sur la page http:\/\/google.com\/ads\/remarketingsetup.\r\n--------------------------------------------------->\r\n<script type=\"text\/javascript\">\r\n\/* <![CDATA[ *\/\r\nvar google_conversion_id = 1070368379;\r\nvar google_custom_params = window.google_tag_params;\r\nvar google_remarketing_only = true;\r\n\/* ]]> *\/\r\n<\/script>\r\n<script type=\"text\/javascript\" src=\"\/\/www.googleadservices.com\/pagead\/conversion.js\">\r\n<\/script>";
+			ncRgpd.fallback(['nc_service_custom_1-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "";
+			ncRgpd.fallback(['nc_service_custom_1-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_custom_1');
+
+			ncRgpd.services.nc_service_gtag_2 = {
+			"key": "nc_service_gtag_2",
+			"type": "analytic",
+			"name": "Google Tag Manager",
+			"uri": "https://support.google.com/analytics/answer/6004245",
+			"usage": "Google Analytics (gtag.js) fait partie des services de mesure d\'audience.<br />Les services de mesure d\'audience permettent de générer des statistiques de fréquentation utiles à l\'amélioration du site.",
+			"needConsent": false,
+			"deactivable": false,
+			"cookies": ['_gat_gtag_GTM_5CT6HQ6','_ga','_ga_(.*?)','_gat','_gid','__utma','__utmb','__utmc','__utmt','__utmz'],
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n\t\t\t\t<!-- Global site tag (gtag.js) - Google Analytics -->\r\n\t\t\t\t<script async src='https:\/\/www.googletagmanager.com\/gtag\/js?id=GTM-5CT6HQ6'><\/script>\r\n\t\t\t\t<script>\r\n\t\t\t\t  window.ga_is_coming = true;\t\t\r\n\t\t\t\t  window.gtag_is_coming = true;\r\n\r\n\t\t\t\t  \/\/ Define dataLayer and the gtag function.\r\n\t\t\t\t  window.dataLayer = window.dataLayer || [];\r\n\t\t\t\t  window.gtag = function gtag(){dataLayer.push(arguments);}\r\n\r\n\t\t\t\t  \r\n\t\t\t\t  \/\/ Set default consent to 'denied' as a placeholder\r\n\t\t\t\t  \/\/ Determine actual values based on your own requirements\r\n\t\t\t\t  window.gtag('consent', 'default', {\r\n\t\t\t\t\t\t  'ad_storage': 'denied',\r\n\t\t\t\t\t\t  'ad_user_data': 'denied',\r\n\t\t\t\t\t\t  'ad_personalization': 'denied',\r\n\t\t\t\t\t\t  'analytics_storage': 'denied',\r\n\t\t\t\t\t\t  'functionality_storage': 'denied',\r\n\t\t\t\t\t\t  'personalization_storage': 'denied',\r\n\t\t\t\t\t\t  'security_storage': 'denied'\r\n\t\t\t\t  });\r\n\t\t\t\t  \r\n\r\n\t\t\t\t  gtag('js', new Date()); \r\n\t\t\t\t  gtag('config', 'GTM-5CT6HQ6'); \r\n\t\t\t\t<\/script>";
+			ncRgpd.fallback(['nc_service_gtag_2-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "\r\n\t\t\t\t<!-- Global site tag (gtag.js) - Google Analytics -->\r\n\t\t\t\t<script async src='https:\/\/www.googletagmanager.com\/gtag\/js?id=GTM-5CT6HQ6'><\/script>\r\n\t\t\t\t<script>\r\n\t\t\t\t  window.ga_is_coming = true;\t\t\r\n\t\t\t\t  window.gtag_is_coming = true;\r\n\r\n\t\t\t\t  \/\/ Define dataLayer and the gtag function.\r\n\t\t\t\t  window.dataLayer = window.dataLayer || [];\r\n\t\t\t\t  window.gtag = function gtag(){dataLayer.push(arguments);}\r\n\r\n\t\t\t\t  \r\n\t\t\t\t  \/\/ Set default consent to 'denied' as a placeholder\r\n\t\t\t\t  \/\/ Determine actual values based on your own requirements\r\n\t\t\t\t  window.gtag('consent', 'default', {\r\n\t\t\t\t\t\t  'ad_storage': 'denied',\r\n\t\t\t\t\t\t  'ad_user_data': 'denied',\r\n\t\t\t\t\t\t  'ad_personalization': 'denied',\r\n\t\t\t\t\t\t  'analytics_storage': 'denied',\r\n\t\t\t\t\t\t  'functionality_storage': 'denied',\r\n\t\t\t\t\t\t  'personalization_storage': 'denied',\r\n\t\t\t\t\t\t  'security_storage': 'denied'\r\n\t\t\t\t  });\r\n\t\t\t\t  \r\n\r\n\t\t\t\t  gtag('js', new Date()); \r\n\t\t\t\t  gtag('config', 'GTM-5CT6HQ6'); \r\n\t\t\t\t<\/script>";
+			ncRgpd.fallback(['nc_service_gtag_2-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_gtag_2');
+
+			ncRgpd.services.nc_service_matomo_3 = {
+			"key": "nc_service_matomo_3",
+			"type": "analytic",
+			"name": "Matomo",
+			"uri": "https://matomo.org/faq/general/faq_146/",
+			"usage": "Matomo fait partie des services de mesure d\'audience.<br />Les services de mesure d\'audience permettent de générer des statistiques de fréquentation utiles à l\'amélioration du site.",
+			"needConsent": false,
+			"deactivable": false,
+			"cookies": ['_pk_cvar(.*?)','_pk_hsr(.*?)','_pk_id(.*?)','_pk_ref(.*?)','_pk_ses(.*?)','_pk_uid(.*?)','piwik_ignore'],
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n\t\t\t\t<!-- Matomo -->\r\n\t\t\t\t<script type='text\/javascript'>\r\n\t\t\t\t  var _paq = window._paq = window._paq || [];\r\n\t\t\t\t  window._paq=_paq;\r\n\t\t\t\t  \/* tracker methods like 'setCustomDimension' should be called before 'trackPageView' *\/\r\n\t\t\t\t  window._paq.push(['trackPageView']);\r\n\t\t\t\t  window._paq.push(['enableLinkTracking']);\r\n\t\t\t\t  (function() {\r\n\t\t\t\t    var u='https:\/\/analytics.net-concept.fr\/';\r\n                                    var v='https:\/\/analytics.net-concept.fr\/';\r\n\t\t\t\t    window._paq.push(['setTrackerUrl', u+'matomo.php']);\r\n\t\t\t\t    window._paq.push(['setSiteId', '3']);\r\n\t\t\t\t    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\r\n\t\t\t\t    g.type='text\/javascript'; g.async=true; g.src=v+'matomo.js'; s.parentNode.insertBefore(g,s);\r\n\t\t\t\t  })();\r\n\t\t\t\t<\/script>\r\n\t\t\t\t<!-- End Matomo Code -->\r\n\t\t\t\t";
+			ncRgpd.fallback(['nc_service_matomo_3-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "";
+			ncRgpd.fallback(['nc_service_matomo_3-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_matomo_3');
+
+			ncRgpd.services.nc_service_matomo_tag_manager_4 = {
+			"key": "nc_service_matomo_tag_manager_4",
+			"type": "analytic",
+			"name": "Matomo Tag Manager",
+			"uri": "https://matomo.org/faq/general/faq_146/",
+			"usage": "Matomo fait partie des services de mesure d\'audience.<br />Les services de mesure d\'audience permettent de générer des statistiques de fréquentation utiles à l\'amélioration du site.",
+			"needConsent": false,
+			"deactivable": false,
+			"cookies": false,
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n                                <!-- Matomo Tag Manager -->\r\n                                <script>\r\n                                var _mtm = window._mtm = window._mtm || [];\r\n                                _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});\r\n                                var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\r\n                                g.async=true; g.src='https:\/\/analytics.net-concept.fr\/js\/container_77UCdicr.js'; s.parentNode.insertBefore(g,s);\r\n                                <\/script>\r\n                                <!-- End Matomo Tag Manager -->\r\n\t\t\t\t";
+			ncRgpd.fallback(['nc_service_matomo_tag_manager_4-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "";
+			ncRgpd.fallback(['nc_service_matomo_tag_manager_4-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_matomo_tag_manager_4');
+
+			ncRgpd.services.nc_service_google_consent_adstorage_5 = {
+			"key": "nc_service_google_consent_adstorage_5",
+			"type": "ads",
+			"name": "Google Consent Mode V2 - Ad Storage",
+			"uri": "https://policies.google.com/privacy",
+			"usage": "Google Consent Mode v2<br />Permet le stockage (comme les cookies) lié à la publicité.",
+			"needConsent": true,
+			"deactivable": true,
+			"cookies": false,
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n\t\t\t\t<!-- Google Consent V2 Ad Storage -->\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'ad_storage': 'granted'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Ad Storage : granted by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>\r\n\t\t\t\t<!-- Google Consent V2 Ad Storage -->";
+			ncRgpd.fallback(['nc_service_google_consent_adstorage_5-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'ad_storage': 'denied'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Ad Storage : denied by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>";
+			ncRgpd.fallback(['nc_service_google_consent_adstorage_5-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_google_consent_adstorage_5');
+
+			ncRgpd.services.nc_service_google_consent_aduserdata_6 = {
+			"key": "nc_service_google_consent_aduserdata_6",
+			"type": "ads",
+			"name": "Google Consent Mode V2 - Ad User Data",
+			"uri": "https://policies.google.com/privacy",
+			"usage": "Google Consent Mode v2<br />Définit le consentement pour l\'envoi à Google de données utilisateur liées à la publicité.",
+			"needConsent": true,
+			"deactivable": true,
+			"cookies": false,
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n\t\t\t\t<!-- Google Consent V2 Ad User Data -->\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'ad_user_data': 'granted'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Ad User Data : granted by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>\r\n\t\t\t\t<!-- Google Consent V2 Ad User Data -->";
+			ncRgpd.fallback(['nc_service_google_consent_aduserdata_6-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'ad_user_data': 'denied'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Ad User Data : denied by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>";
+			ncRgpd.fallback(['nc_service_google_consent_aduserdata_6-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_google_consent_aduserdata_6');
+
+			ncRgpd.services.nc_service_google_consent_adpersonalization_7 = {
+			"key": "nc_service_google_consent_adpersonalization_7",
+			"type": "ads",
+			"name": "Google Consent Mode V2 - Ad Personalization",
+			"uri": "https://policies.google.com/privacy",
+			"usage": "Google Consent Mode v2<br />Définit le consentement pour la publicité personnalisée.",
+			"needConsent": true,
+			"deactivable": true,
+			"cookies": false,
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n\t\t\t\t<!-- Google Consent V2 Ad Personalization -->\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'ad_personalization': 'granted'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Ad Personalization : granted by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>\r\n\t\t\t\t<!-- Google Consent V2 Ad Personalization -->";
+			ncRgpd.fallback(['nc_service_google_consent_adpersonalization_7-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'ad_personalization': 'denied'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Ad Personalization : denied by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>";
+			ncRgpd.fallback(['nc_service_google_consent_adpersonalization_7-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_google_consent_adpersonalization_7');
+
+			ncRgpd.services.nc_service_google_consent_analyticsstorage_8 = {
+			"key": "nc_service_google_consent_analyticsstorage_8",
+			"type": "analytic",
+			"name": "Google Consent Mode V2 - Analytics Storage",
+			"uri": "https://policies.google.com/privacy",
+			"usage": "Google Consent Mode v2<br />Permet le stockage (comme les cookies) lié à l\'analyse (par exemple, la durée des visites).",
+			"needConsent": true,
+			"deactivable": true,
+			"cookies": false,
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n\t\t\t\t<!-- Google Consent V2 Analytics Storage -->\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'analytics_storage': 'granted'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Analytics Storage : granted by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>\r\n\t\t\t\t<!-- Google Consent V2 Analytics Storage -->";
+			ncRgpd.fallback(['nc_service_google_consent_analyticsstorage_8-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'analytics_storage': 'denied'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Analytics Storage : denied by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>";
+			ncRgpd.fallback(['nc_service_google_consent_analyticsstorage_8-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_google_consent_analyticsstorage_8');
+
+			ncRgpd.services.nc_service_google_consent_functionalitystorage_9 = {
+			"key": "nc_service_google_consent_functionalitystorage_9",
+			"type": "ads",
+			"name": "Google Consent Mode V2 - Functionality Storage",
+			"uri": "https://policies.google.com/privacy",
+			"usage": "Google Consent Mode v2<br />Permet le stockage qui prend en charge les fonctionnalités du site Web ou de l\'application (par exemple, les paramètres linguistiques).",
+			"needConsent": true,
+			"deactivable": true,
+			"cookies": false,
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n\t\t\t\t<!-- Google Consent V2 Functionality Storage -->\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'functionality_storage': 'granted'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Functionality Storage : granted by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>\r\n\t\t\t\t<!-- Google Consent V2 Functionality Storage -->";
+			ncRgpd.fallback(['nc_service_google_consent_functionalitystorage_9-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'functionality_storage': 'denied'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Functionality Storage : denied by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>";
+			ncRgpd.fallback(['nc_service_google_consent_functionalitystorage_9-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_google_consent_functionalitystorage_9');
+
+			ncRgpd.services.nc_service_google_consent_personalizationstorage_10 = {
+			"key": "nc_service_google_consent_personalizationstorage_10",
+			"type": "ads",
+			"name": "Google Consent Mode V2 - Personalization Storage",
+			"uri": "https://policies.google.com/privacy",
+			"usage": "Google Consent Mode v2<br />Permet le stockage lié à la personnalisation (par exemple, les recommandations de vidéos)",
+			"needConsent": true,
+			"deactivable": true,
+			"cookies": false,
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n\t\t\t\t<!-- Google Consent V2 Personalization Storage -->\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'personalization_storage': 'granted'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Personalization Storage : granted by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>\r\n\t\t\t\t<!-- Google Consent V2 Personalization Storage -->";
+			ncRgpd.fallback(['nc_service_google_consent_personalizationstorage_10-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'personalization_storage': 'denied'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Personalization Storage : denied by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>";
+			ncRgpd.fallback(['nc_service_google_consent_personalizationstorage_10-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_google_consent_personalizationstorage_10');
+
+			ncRgpd.services.nc_service_google_consent_securitystorage_11 = {
+			"key": "nc_service_google_consent_securitystorage_11",
+			"type": "ads",
+			"name": "Google Consent Mode V2 - Security Storage",
+			"uri": "https://policies.google.com/privacy",
+			"usage": "Google Consent Mode v2<br />Permet le stockage lié à la sécurité (par exemple, la fonctionnalité d\'authentification, la prévention des fraudes et les autres systèmes de protection des utilisateurs).",
+			"needConsent": true,
+			"deactivable": true,
+			"cookies": false,
+			"js": function() {
+			"use strict";
+			var code_ok = "\r\n\t\t\t\t<!-- Google Consent V2 Security Storage -->\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'security_storage': 'granted'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Security Storage : granted by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>\r\n\t\t\t\t<!-- Google Consent V2 Security Storage -->";
+			ncRgpd.fallback(['nc_service_google_consent_securitystorage_11-canvas'], function(x) {
+			return code_ok;
+			});
+			},
+			"fallback": function() {
+			"use strict";
+			var code_nok = "\r\n\t\t\t\t<script>\r\n\t\t\t\t\twindow.ga_fallback = setTimeout( function() {\r\n                                                window.gtag('consent', 'update', {\r\n                                                        'security_storage': 'denied'\r\n                                                });\r\n                                                console.debug('Google Consent V2 : Security Storage : denied by NC-RGPD');\r\n                                        }, 2000);\r\n\t\t\t\t<\/script>";
+			ncRgpd.fallback(['nc_service_google_consent_securitystorage_11-canvas'], function(x) {
+			return code_nok;
+			});
+			}
+			};
+			(ncRgpd.job = ncRgpd.job || []).push('nc_service_google_consent_securitystorage_11');
+
+			</script>
+
+			<!-- RGPD Inserted TAG for nc_service_ga_universal_0 --><meta name="rgpd-meta-nc_service_ga_universal_0" class="nc_service_ga_universal_0-canvas" data-pos="head"><!-- /RGPD Inserted TAG for nc_service_ga_universal_0 --><!-- RGPD Inserted TAG for nc_service_gtag_2 --><meta name="rgpd-meta-nc_service_gtag_2" class="nc_service_gtag_2-canvas" data-pos="head"><!-- /RGPD Inserted TAG for nc_service_gtag_2 --><!-- RGPD Inserted TAG for nc_service_google_consent_adstorage_5 --><meta name="rgpd-meta-nc_service_google_consent_adstorage_5" class="nc_service_google_consent_adstorage_5-canvas" data-pos="head"><!-- /RGPD Inserted TAG for nc_service_google_consent_adstorage_5 --><!-- RGPD Inserted TAG for nc_service_google_consent_aduserdata_6 --><meta name="rgpd-meta-nc_service_google_consent_aduserdata_6" class="nc_service_google_consent_aduserdata_6-canvas" data-pos="head"><!-- /RGPD Inserted TAG for nc_service_google_consent_aduserdata_6 --><!-- RGPD Inserted TAG for nc_service_google_consent_adpersonalization_7 --><meta name="rgpd-meta-nc_service_google_consent_adpersonalization_7" class="nc_service_google_consent_adpersonalization_7-canvas" data-pos="head"><!-- /RGPD Inserted TAG for nc_service_google_consent_adpersonalization_7 --><!-- RGPD Inserted TAG for nc_service_google_consent_analyticsstorage_8 --><meta name="rgpd-meta-nc_service_google_consent_analyticsstorage_8" class="nc_service_google_consent_analyticsstorage_8-canvas" data-pos="head"><!-- /RGPD Inserted TAG for nc_service_google_consent_analyticsstorage_8 --><!-- RGPD Inserted TAG for nc_service_google_consent_functionalitystorage_9 --><meta name="rgpd-meta-nc_service_google_consent_functionalitystorage_9" class="nc_service_google_consent_functionalitystorage_9-canvas" data-pos="head"><!-- /RGPD Inserted TAG for nc_service_google_consent_functionalitystorage_9 --><!-- RGPD Inserted TAG for nc_service_google_consent_personalizationstorage_10 --><meta name="rgpd-meta-nc_service_google_consent_personalizationstorage_10" class="nc_service_google_consent_personalizationstorage_10-canvas" data-pos="head"><!-- /RGPD Inserted TAG for nc_service_google_consent_personalizationstorage_10 --><!-- RGPD Inserted TAG for nc_service_google_consent_securitystorage_11 --><meta name="rgpd-meta-nc_service_google_consent_securitystorage_11" class="nc_service_google_consent_securitystorage_11-canvas" data-pos="head"><!-- /RGPD Inserted TAG for nc_service_google_consent_securitystorage_11 -->		<style type="text/css" id="wp-custom-css">
+			.lien-tuile a{
+	font-size: 1.7rem;
+}
+
+.ombrage {
+  padding:3rem 1.3rem;
+}
+.hauteur-egale{
+	align-items: stretch!important;
+}
+
+.fond_etendu .nav-icon1 span {
+	background: #222148 !important;
+}
+
+@media screen and (max-width: 1160px) {
+  .fond_etendu.open .menu_realisation #access .menu-principal ul li.opened > ul, .fond_etendu.open .menu_realisation #access .menu-principal ul li.opened > .sub-menu {
+    top: 80px;
+    padding-top: 60px;
+  }
+}
+
+@media screen and (max-width: 1344px) {
+  .fond_etendu .menu-principal ul.menu > li span {
+    font-size: 16px;
+    color: #222148;
+  }
+}
+
+.menu-principal ul ul a {
+line-height: 0.8em;
+padding: 8px 25px;
+}
+
+.home .bloc_actu_home .item
+{
+  width: 31.7%;
+  margin: 0 30px 30px 0;
+}
+
+.texte_blanc span.bulle_verte{
+	color:#222148!important;
+}
+
+.rangee #pgc-w63f3a0cfb79d3-0-0{
+	background: transparent!important;
+}
+.rangee .panel-grid-cell{z-index:998;background-color:#fff;
+} 
+.bounce-3 {
+			animation-duration: 2s;
+        animation-iteration-count: infinite;
+        animation-name: bounce-3;
+        animation-timing-function: linear;
+    }
+    @keyframes bounce-3 {
+        0%   { transform: translateY(0); }
+        50%  { transform: translateY(-10px); }
+        100% { transform: translateY(0); }
+    }
+
+.mockup-desktop .so-widget-sow-image-default-d6014b76747a-18959 .sow-image-container .so-widget-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    bottom: 91px;
+}
+
+.nc-card{
+	    border-radius: 20px;
+    padding: 30px;
+}
+
+.moov-up .so-widget-sow-image-default-d6014b76747a-18959 .sow-image-container .so-widget-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    bottom: 180px;
+}
+.trois_blocs_home-2 {
+    padding: 100px 0 200px;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    width: 100%;
+}
+
+.hauteuregale{
+	align-items:stretch;
+}
+.hauteuregale .so-panel, .hauteuregale .nc-card{height:100%}
+
+.casclient-parallax{padding:350px 0;}
+
+@media screen and (max-width: 886px) {
+.mockup-desktop .so-widget-sow-image-default-d6014b76747a-18959 .sow-image-container .so-widget-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+		position: relative;
+    bottom: 0px;
+}
+	.nc-card {
+    border-radius: 20px;
+    padding: 35px 0 35px;
+    margin-bottom: 20px;
+}
+.moov-up .so-widget-sow-image-default-d6014b76747a-18959 .sow-image-container .so-widget-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    bottom: 0px;
+}
+}
+@media screen and (max-width: 886px) {
+	
+	.moov-up-mobile{
+		margin-top: -70px!important;
+	}	
+	.casclient-parallax	{padding:100px 0!important;}
+
+.mockup-desktop .so-widget-sow-image-default-d6014b76747a-18959 .sow-image-container .so-widget-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+		position: relative;
+    bottom: 0px;
+}
+	.nc-card {
+    border-radius: 20px;
+    padding: 35px 0 35px;
+    margin-bottom: 20px;
+}
+.moov-up .so-widget-sow-image-default-d6014b76747a-18959 .sow-image-container .so-widget-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    bottom: 0px;
+}
+	#pg-w6156c9e0ac7c6-0> .panel-row-style {
+    background-image: none !important;
+    background-color: #D10F1C !important;
+}
+}
+
+#pg-w6155be5548797-0> .panel-row-style {
+    background-image: url(https://www.net-concept.fr/wp-content/uploads/bg-testimonial.jpg);
+    background-repeat: repeat-x !important;
+    background-position: bottom !important;
+}
+
+.wpsm-show:before{ 
+  content:url(/wp-content/uploads/Groupe-7448.svg) ;
+  position:relative; 
+  top:4px;
+ }
+.wpsm-hide:before{ 
+  content:url(/wp-content/uploads/Groupe-7450.svg) ;
+  position:relative; 
+  top:4px;
+ }
+.wpsm-hide{
+	  color: #00ADB2 !important;
+    font-size: 110% !important;
+}
+.wpsm-show{
+	  color: #00ADB2 !important;
+    font-size: 110% !important;
+}
+
+.gf_page_steps{
+	display:flex;
+	gap: 20px;
+	margin-top: 40px;
+	margin-bottom: 54px;
+	color: #222148;
+	position: relative;
+	z-index: 2;
+}
+
+.gf_step{
+	border: 1px solid #fff;
+  padding: 10px 15px;
+  display: inline-flex;
+  align-items: center;
+  background-color: #222148;
+  line-height: 1;
+  height: 40px;
+  width: 40px;
+}
+
+.gf_step .gf_step_active .gf_step_first .gf_step_last{
+	display: flex;
+	align-items: center;
+	text-align: center;
+}
+
+.gf_step_number{
+	display:flex;
+	align-items: center;
+	top: 10px;
+	text-align: center;
+}
+
+.gf_step_active{
+	background-color: #fff;
+}
+
+.gf_step_completed{
+	background-color: #18FF9D;
+	border: 1px solid #18FF9D;
+}
+
+
+.gf_step_active span.gf_step_number{
+	color: #222148!important;
+}
+
+.briefclient hr{
+	background-color: #fff;
+	margin-top:-30px;
+}
+
+#gform_wrapper_44 .ginput_container.ginput_container_textarea{
+	margin-top: 20px;
+}
+
+#gform_wrapper_44 .gfield_label.gform-field-label{
+	font-size: 20px!important;
+}
+
+legend.gfield_label.gform-field-label.gfield_label_before_complex{
+	font-size: 20px!important;
+	color: #fff!important;
+}
+
+#gform_wrapper_44 .ginput_container.ginput_container_checkbox{
+	margin-top: 20px;
+}
+
+#gform_wrapper_44 .gform-field-label.gform-field-label--type-inline{
+	font-size: 16px;
+}
+
+#gform_wrapper_44 .gform_body .gfield{
+	padding-bottom: 40px;
+}
+
+#gform_wrapper_44 .gform_body .gfield textarea{
+	padding: 10px 18px !important;
+}
+
+#gform_wrapper_44 .ui-datepicker-calendar{
+	background-color: #fff;
+	color: #fff;
+}
+
+#ui-datepicker-div {
+	background-color: #fff;
+  border-radius: 20px;
+  padding: 10px;
+  border: solid;
+	
+}
+
+.single-nc_realisation .bandeau-header{padding-bottom: 120px;}
+
+@media screen and (max-width: 800px) {
+    .bloc_texte_slide .bulle_verte span,.bloc_texte_slide p span {
+      font-size: 34px !important;
+    }
+    .bulle_verte {
+        padding: 10px 20px;
+    }
+    .bloc_texte_slide{
+        margin-bottom: 30px;
+    }
+    .single-nc_realisation .bandeau-header {
+      padding-bottom: 20px;
+    }
+	.bloc_texte_header_slide p {
+  margin-bottom: 50px;
+}
+	.btn_vert_fleche{text-align:left!important;}
+  }
+		</style>
+		<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript>
+    </head>
+
+    <body class="wp-singular post-template-default single single-post postid-17038 single-format-standard wp-theme-hypnose">
+
+        <div id="fond_etendu" class="fond_etendu">
+            <div class="reseaux_sociaux bloc_reseaux_sociaux">
+   
+    </div>            
+            <div id="decor">
+                <div id="page" class="hfeed">
+                    <header id="branding" role="banner" class="screen-width">
+                        
+                        <nav id="accessibility" role="navigation">
+                            <ul class="evitements">
+                                                                <li><a class="assistive-text" accesskey="S" href="#main">Aller au texte</a></li>
+                                <li><a class="assistive-text" href="#access">Aller au menu</a></li>
+                            </ul>
+                        </nav><!--#accessibility-->
+
+
+                                                <div class="bloc_haut_page clearfix">
+
+                            <div class="menu_logo_phone clearfix">
+                                <div class="logo">
+                                    <div class="logo-site widget-area-top-center">
+                                                                                    <a class="site-title" href="https://www.net-concept.fr/" title="Net Concept" rel="home"><img src="https://www.net-concept.fr/wp-content/uploads/Composant-56-–-2.svg" alt="Net Concept" /></a>
+                                                                                                                    </div>
+                                </div>
+
+
+                                <div class="menu_principal_site menu_responsive clearfix">
+                                    <div class="bloc_menu">
+                                        <div class="bouton_fermer">
+                                                                                    </div>
+                                        <div id="nav-icon1" class="nav-icon1">
+                                            <span></span>
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="menu_principal_site menu_non_responsive clearfix">
+                                    <div class="skip-link screen-reader-text"><a href="#content" title="Passer au contenu">Passer au contenu</a></div>
+                                    <strong class="assistive-text">Menu principal</strong>
+                                    <div class="menu_realisation">
+
+                                        <nav id="access" role="navigation">
+                                            <div class="menu-principal"><ul id="menu-principal" class="menu"><li id="menu-item-19635" class="menu-expertises menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-19635"><a href="https://www.net-concept.fr/agence-communication-digitale/"><span>Expertises</span></a>
+<ul class="sub-menu">
+	<li id="menu-item-17474" class="disabled_lien menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-17474"><a><span>Conseil et stratégie digital</span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-17562" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-17562"><a href="https://www.net-concept.fr/agence-communication-digitale/strategie-digitale/"><span>Stratégie Digitale</span></a></li>
+		<li id="menu-item-17473" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-17473"><a href="https://www.net-concept.fr/agence-communication-digitale/redaction-cahier-charges/"><span>Rédaction de cahiers des charges</span></a></li>
+		<li id="menu-item-22276" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-22276"><a href="https://www.net-concept.fr/agence-communication-digitale/eco-responsable/"><span>Numérique responsable</span></a></li>
+		<li id="menu-item-14058" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14058"><a href="https://www.net-concept.fr/agence-communication-digitale/webmastering/"><span>Stratégie d&rsquo;animation</span></a></li>
+		<li id="menu-item-14062" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14062"><a href="https://www.net-concept.fr/agence-communication-digitale/centre-agree-formation/"><span>Formation</span></a></li>
+		<li id="menu-item-27028" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27028"><a href="https://www.net-concept.fr/agence-communication-digitale/generative-engine-optimization-geo-la-nouvelle-frontiere-de-la-visibilite/"><span>Generative Engine Optimization (GEO)</span></a></li>
+	</ul>
+</li>
+	<li id="menu-item-17471" class="disabled_lien menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-17471"><a href="#"><span>Studio Graphique &#8211; UX-UI</span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-14068" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14068"><a href="https://www.net-concept.fr/agence-communication-digitale/charte-graphique/"><span>Charte graphique</span></a></li>
+		<li id="menu-item-14063" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14063"><a href="https://www.net-concept.fr/agence-communication-digitale/identite-visuelle/"><span>Identité visuelle digitale</span></a></li>
+		<li id="menu-item-15013" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15013"><a href="https://www.net-concept.fr/agence-communication-digitale/ui-ux-design/"><span>UI / UX Design</span></a></li>
+		<li id="menu-item-16340" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16340"><a href="https://www.net-concept.fr/agence-communication-digitale/creation-logo-angers/"><span>Création de logo</span></a></li>
+	</ul>
+</li>
+	<li id="menu-item-17470" class="disabled_lien menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-17470"><a href="#"><span>Développement web</span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-20869" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20869"><a href="https://www.net-concept.fr/creation-site-sur-mesure/"><span>Création site internet sur-mesure</span></a></li>
+		<li id="menu-item-17576" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-17576"><a href="https://www.net-concept.fr/site-vente-ligne/"><span>Création de sites E-commerce</span></a></li>
+		<li id="menu-item-25189" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-25189"><a href="https://www.net-concept.fr/actualites/la-marketplace-comme-relais-de-croissance/"><span>Market places</span></a></li>
+		<li id="menu-item-17565" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-17565"><a href="https://www.net-concept.fr/agence-communication-digitale/refonte-site-web/"><span>Refonte de votre site internet</span></a></li>
+		<li id="menu-item-14059" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14059"><a href="https://www.net-concept.fr/agence-communication-digitale/accessibilite-site-web/"><span>Accessibilité numérique</span></a></li>
+		<li id="menu-item-25190" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-25190"><a href="https://www.net-concept.fr/actualites/quest-ce-quun-store-locator/"><span>Store Locator</span></a></li>
+		<li id="menu-item-14066" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14066"><a href="https://www.net-concept.fr/agence-communication-digitale/developpement/"><span>Développement sur-mesure</span></a></li>
+	</ul>
+</li>
+	<li id="menu-item-17472" class="disabled_lien menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-17472"><a href="#"><span>Maintenance et sécurité</span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-14060" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14060"><a href="https://www.net-concept.fr/agence-communication-digitale/hebergement-site-internet/"><span>Hébergement</span></a></li>
+		<li id="menu-item-14061" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14061"><a href="https://www.net-concept.fr/agence-communication-digitale/expertise-nom-domaine/"><span>L’expertise en nom de domaine</span></a></li>
+		<li id="menu-item-14064" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14064"><a href="https://www.net-concept.fr/agence-communication-digitale/securite-protection/"><span>Maintenance, Sécurité &#038; Protection de sites</span></a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-14123" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-14123"><a href="https://www.net-concept.fr/agence-creation-site-internet/"><span>Agences</span></a>
+<ul class="sub-menu">
+	<li id="menu-item-25409" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25409"><a href="https://www.net-concept.fr/qui-sommes-nous/"><span>Qui sommes-nous ?</span></a></li>
+	<li id="menu-item-25357" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25357"><a href="https://www.net-concept.fr/equipe-net-concept/"><span>L’équipe Net Concept</span></a></li>
+	<li id="menu-item-14054" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14054"><a href="https://www.net-concept.fr/nos-partenaires/"><span>Nos Partenaires</span></a></li>
+	<li id="menu-item-27012" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27012"><a href="https://www.net-concept.fr/conception-site-web-angers/"><span>L’agence web d’Angers</span></a></li>
+	<li id="menu-item-18864" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18864"><a href="https://www.net-concept.fr/agence-web/nantes/"><span>L’agence web de Nantes</span></a></li>
+	<li id="menu-item-14607" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14607"><a href="https://www.net-concept.fr/agence-web/le-mans/"><span>L’agence web du Mans</span></a></li>
+	<li id="menu-item-17220" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-17220"><a href="https://www.net-concept.fr/agence-web/rennes/"><span>L’agence web de Rennes</span></a></li>
+</ul>
+</li>
+<li id="menu-item-13784" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13784"><a href="https://www.net-concept.fr/nos-realisations/"><span>Cas Clients</span></a></li>
+<li id="menu-item-14140" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-14140"><a href="https://www.net-concept.fr/actualites/"><span>News</span></a></li>
+<li id="menu-item-13422" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13422"><a href="https://www.net-concept.fr/contact/"><span>Contact</span></a></li>
+</ul></div>                                        </nav>
+                                    </div>
+                                </div>
+
+
+                                <div class="telephone briefez-nous">
+                                                                        <div class="bloc clearfix">
+                                        <div class="numero phone">
+                                            <a class="contact" href="https://www.net-concept.fr/contact/" title="Briefez-nous">
+                                                Briefez-nous
+                                            </a>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="shadow"></div>
+
+                    </header><!-- #branding -->
+
+                    <div class="opacity-layer"></div>
+<style>
+.bandeau-header {
+	padding: 70px 0 160px;
+}
+
+</style>
+
+<article id="post-17038">
+    
+
+
+<div class="entry-header bandeau-header" style='background: #F3F3FF'>
+
+
+
+	<div class="border_bread">
+
+		<div class="taille_grille">
+
+			<div class="bloc_titre_fil_arianne">
+
+				<nav class="nc_breadcrumb"><span class="intro">Vous êtes ici : </span><span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a itemprop="item" rel="index" itemprop="url" href="https://www.net-concept.fr" title="Aller à la page d'accueil"><span itemprop="name">Accueil</span><meta itemprop="position" content="1" /></a> / </span><span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"> <a itemprop="item" href="https://www.net-concept.fr/developpement-web/" title="Lien vers Développement Web"><span itemprop="name">Développement Web</span><meta itemprop="position" content="2" /></a> / </span><span class="u-are-here">Le développement web, c&rsquo;est quoi ? Le métier de développeur</span></nav>
+					<div class="titre">
+
+						Le développement web, c&rsquo;est quoi ? Le métier de développeur
+					</div>
+
+				
+				<p class='noteGoolgle' ></p>
+			</div>
+
+
+
+		</div>
+
+
+
+	</div>
+
+</div><!-- .entry-header -->    <div id="main" role="main">
+
+        <div id="content" class="content">
+            <div class="taille_grille">
+                <div class="row">
+                    <div class="col span_12">
+                        <div class="image"><img width="1920" height="1055" src="https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Developpement Web - Agence Web Angers - Wordpress - Net Concept" decoding="async" fetchpriority="high" srcset="https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept.png 1920w, https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept-300x165.png 300w, https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept-1536x844.png 1536w, https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept-1320x725.png 1320w" sizes="(max-width: 1920px) 100vw, 1920px" /></div>                        <div class="texte">
+                                                        <h1>Le développement Web, c&rsquo;est quoi ?</h1>
+<p>Le développement Web désigne de manière générale les tâches associées au <strong>développement de sites Web</strong> destinés à être hébergés via un intranet ou Internet. Le processus de développement web comprend, entre autres, la conception de sites web, le développement de contenu web, l&rsquo;élaboration de <strong>scripts</strong> côté client ou côté serveur et la configuration de la sécurité du réseau.</p>
+<p>Le développement Web est le codage ou la programmation qui permet de faire fonctionner un site Web, selon les exigences du propriétaire. Il traite principalement de l&rsquo;aspect non conceptuel de la création de sites Web, qui comprend le codage et l&rsquo;écriture du balisage.</p>
+<p>Le développement Web va de la création de pages en texte brut à des <strong>applications </strong>Web complexes, des applications de réseaux sociaux et des applications commerciales électroniques. Le <a href="https://www.net-concept.fr/agence-communication-digitale/developpement/">développement sur-mesure</a> est très rependu pour répondre aux besoins d&rsquo;une entreprise. </p>
+<p>Dans cet article nous examinerons les types de développeurs web, et nous nous pencherons sur le débat entre conception web et développement web. Nous aborderons également certains des <strong>langages de programmation</strong> les plus populaires pour les développeurs web, notamment Python, JavaScript et HTML.</p>
+<div class="btn_bleu btn_noir"><a href="https://www.net-concept.fr/contact/" target="_blank" rel="noopener">En savoir plus</a></div>
+<p>&nbsp;</p>
+<h2>Quelle est la fonction d&rsquo;un développeur Web ?</h2>
+<p>Un développeur ou programmeur Web est une personne qui prend un projet Web, qui a été pensée et réfléchie par un client ou une équipe de conception, et la transforme en site Web. Ils le font en écrivant des lignes de code compliqué. Pour les écrire, ils utilisent différents langages avec une spécificité et une utilité pour chacun d&rsquo;entre eux. </p>
+<p>Les développeurs Web ont un travail assez difficile, car ils doivent prendre une langue que nous comprenons, comme l&rsquo;anglais, et la traduire dans une langue qu&rsquo;un ordinateur comprend, comme <strong>Python</strong> ou <strong>HTML</strong>.</p>
+<p>Comme vous pouvez l&rsquo;imaginer, cela va prendre beaucoup de temps et d&rsquo;efforts pour apprendre différents langages de programmation ainsi que leurs utilisations. Différents types de développeurs se spécialisent dans différents domaines, ce qui signifie que les grands <strong>projets Web</strong> sont généralement une collaboration entre plusieurs développeurs différents.</p>
+<p>&nbsp;</p>
+<p><a href="https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept.png"><img decoding="async" class=" wp-image-17039 aligncenter" src="https://www.net-concept.fr/wp-content/uploads/Developpement-web-Agence-Web-Net-Concept-1920x1055.png" alt="Developpement Web - Agence Web Angers - WordPress - Net Concept" width="758" height="391" /></a></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h2>Les 3 types de développements web ?</h2>
+<p>Les trois principaux types de développeurs sont front-end, back-end et full-stack.</p>
+<p>Les développeurs <strong>front-end</strong> s&rsquo;occupent de la partie d&rsquo;un site Web que les gens voient et avec laquelle ils interagissent.</p>
+<p>Les développeurs <strong>back-end</strong> sont responsables eux, du code en arrière-plan. Ce code va servir à contrôler la façon dont un site Web va se charger et s&rsquo;exécuter.</p>
+<p>Les développeurs <strong>full-stack</strong> font un peu de tout .</p>
+<p>Les termes « front-end » et « back-end » sont utilisés dans le métier de programmeurs pour décrire les couches d&rsquo;un site web.</p>
+<p>&nbsp;</p>
+<h3>Que veut dire « développement front-end » ? Comment ça marche ?</h3>
+<p>Un développeur front-end va prendre en charge la conception du site Web et écrire le code nécessaire pour l&rsquo;implémenter sur le Web. Il se doit de maîtriser au moins trois <strong>langages de programmation</strong> que sont, <strong>HTML</strong>, <strong>CSS</strong> et <strong>JavaScript</strong>. Il a aussi des responsabilités dans le référencement naturel (<strong>SEO</strong>), la conception graphique et l&rsquo;édition des images et photos du site. Mais aussi les différents tests (utilisabilité et accessibilité) ainsi que la performance du site web et sa compatibilité avec les différents navigateurs et format d&rsquo;affichage (mobile, desktop) autrement dit « responsive design ».</p>
+<p>&nbsp;</p>
+<h4>Les différents langages utilisé en développement web front-end.</h4>
+<p><strong>HTML</strong> permet d&rsquo;intégrer du contenu à un site Web tout en le divisant en titres, paragraphes et tableaux. C’est un langage essentiel. Il indique au site Web quel contenu afficher et, dans une certaine mesure, comment l&rsquo;afficher.</p>
+<p>Des commandes telles que «lien», «image» ou «vidéo», indiquent à votre navigateur quoi afficher, d&rsquo;où obtenir le contenu et comment l&rsquo;afficher.</p>
+<p><strong>CSS</strong> est utilisé en conjonction avec HTML. Alors que HTML indique à la page Web quel contenu afficher, CSS indique à la page Web comment afficher le contenu &#8211; c&rsquo;est un langage de «<strong>style</strong>». Il va notamment permettre le changement de couleurs, de polices, le positionnement des éléments ainsi que le changement de taille du texte.</p>
+<p><strong>JavaScript</strong> va quand à lui, rendre votre site Web réactif, interactif et attrayant pour vos visiteurs. Un développeur JavaScript va travailler sur des extraits de code JavaScript qui, souvent seront intégrés au code source HTML d&rsquo;un site Web. Bien qu&rsquo;il ait toujours été un langage front-end, JavaScript devient également de plus en plus populaire pour le développement principal.</p>
+<p>&nbsp;</p>
+<h3>Que veut dire « développement back-end » ? Comment ça marche ?</h3>
+<p>Alors que les développeurs front-end sont responsables de la programmation côté client, les développeurs back-end doivent s&rsquo;occuper du côté <strong>serveur</strong>.</p>
+<p>Cela signifie qu&rsquo;ils doivent créer le code et les programmes qui alimentent le serveur du site web, les bases de données et toutes les applications que contient le site internet. Ils utilisent un large éventail de langages différents côté serveur afin de construire des programmes compliqués.</p>
+<p>Parmi les langages les plus utilisés, citons PHP, Python, Java et Ruby, tandis que le SQL est couramment utilisé pour gérer et analyser les données dans les bases de données des sites web.</p>
+<p>La vitesse d&rsquo;un site web étant une considération majeure lorsqu&rsquo;il s&rsquo;agit d&rsquo;optimisation pour les moteurs de recherche (SEO), elle est un facteur important lors du développement du back-end.</p>
+<p>&nbsp;</p>
+<h4>Les différents langages utilisé en développement web back-end.</h4>
+<p><strong>PHP</strong> a dominé les définitions de ce qu&rsquo;est le développement web. Connu comme le langage de l&rsquo;internet, il est actuellement utilisé sous une forme ou une autre sur plus de 80 % des sites web existants. Le PHP est très populaire auprès des développeurs. Notamment sur les sites web construits sur des plateformes comme WordPress. PHP joue un rôle particulièrement important en matière de développement WordPress .</p>
+<p>Ce language permet de réaliser des choses comme des boîtes de dialogue s&rsquo;ouvrant sur un écran en réponse aux actions d&rsquo;un utilisateur. Mais aussi des chatbots répondant au comportement définit de l&rsquo;utilisateur avec des messages correspondants. Ou encore une animation qui se produit lorsqu&rsquo;un utilisateur défile au-delà d&rsquo;un certain point sur une page. C&rsquo;est-à-dire, toutes les fonctions de site Web dynamiques qui doivent se produire à l&rsquo;écran sans que l&rsquo;utilisateur ait à recharger manuellement un site.</p>
+<p><strong>Python</strong> est un langage de programmation orienté objet de haut niveau utilisé principalement pour le développement de sites Web et d&rsquo;applications. C&rsquo;est un langage de programmation à usage général, ce qui est une autre façon de dire qu&rsquo;il peut être utilisé pour presque tout. Plus important encore, il s&rsquo;agit d&rsquo;un langage interprété, ce qui signifie que le code écrit n&rsquo;est pas réellement traduit dans un format lisible par ordinateur au moment de l&rsquo;exécution.</p>
+<p>Le cas d&rsquo;utilisation le plus basique de Python est un langage de script et d&rsquo;automatisation. Il est également utilisé pour automatiser les interactions avec les navigateurs Web ou les interfaces graphiques des applications.</p>
+<p><strong>Java</strong> est un vieux langage qui est populaire pour toute une série d&rsquo;utilisation de programmation différentes. Du point de vue du développement web, Java est utilisé pour créer des applications web réactives et évolutives qui sont utilisées pour la conception rapide de sites web.</p>
+<p><strong>Ruby</strong> est le plus utilisé pour créer des applications Web. Cependant, c&rsquo;est un langage à usage général similaire à Python, il a donc de nombreuses autres applications comme l&rsquo;analyse de données, le prototypage et la preuve de concepts. Le language ruby fera gagner du temps et des efforts, ce qui accélérera l&rsquo;achèvement du projet sans sacrifier ses fonctionnalités.</p>
+<p>Tous ces languages vont permettre de réaliser et d&rsquo;assurer une évolutivité et disponibilité du réseau ainsi que la gestion de base de données, leurs sauvegardes, leurs transformations et leur cyber-sécurité.</p>
+<p>&nbsp;</p>
+<h2>Quelle différence entre Web-Design et Web-Développement ?</h2>
+<p>Le web design et le développement web sont deux choses différentes, mais bien sûr, cela dépend de la façon dont vous définissez « design » et « développement ». Il faut des connaissances différentes pour comprendre ce qu&rsquo;est un concepteur de site web et ce qu&rsquo;est un développeur de site web. Ces professions sont différentes et elles ont les rôles suivants :</p>
+<p>Le <strong>web designer</strong> est la personne qui est responsable de la création du concept du site web. Il peut décider que le site doit avoir une certaine couleur, un certain contenu et des pages spécifiques. C&rsquo;est un expert en infographie, et dispose de grandes compétences techniques pour réaliser des logos et vidéos. Il indique au développeur où ces éléments doivent être placés sur la page web. Cependant, ils ne participent pas à la construction du site web ou du code sous-jacent.</p>
+<p>Le <strong>développeur web</strong> prend les concepts du designer et crée le code. Il utilise les différentes technologies et ressources vues précédemment pour transformer et concevoir une idée en un site web, et les mettre à la disposition de personnes comme vous.</p>
+<p>Découvrez nos articles web : <a href="https://www.net-concept.fr/actualites/quels-sont-les-differents-formats-dimage-et-ceux-adaptes-pour-le-web/">Quels sont les différents formats d’image et ceux adaptés pour le web ?</a> &#8211; <a href="https://www.net-concept.fr/actualites/limportance-du-marketing-video/">L’importance du marketing vidéo</a> &#8211;<a href="https://www.net-concept.fr/actualites/tendances-webdesign-2022/">Les tendances du webdesign en 2022</a></p>
+<h4>Net Concept est une agence Web &amp; digital spécialisé dans la création et refonte de site internet (vitrine et e-commerce).</h4>
+<div class="btn_bleu btn_noir"><a href="/contact/" target="_blank" rel="noopener">Demande de renseignement</a></div>
+                        </div>
+                        <div class="pagination_single clearfix">
+                            <div class="previous bloc">
+                                <a href="https://www.net-concept.fr/actualites/nous-sommes-disponibles/" rel="prev">&lt Article précédent</a>                            </div>
+                            <div class="next bloc">
+                                <a href="https://www.net-concept.fr/actualites/10-conseils-et-techniques-seo-a-connaitre/" rel="next">Article suivant &gt</a>                            </div>
+                        </div>
+                    </div>
+					                </div>
+
+                                <div class="autre_article list-actus">
+                    <div class="titre_autre_actu h2-like">
+                        Sur le même sujet                    </div>
+                    <div class="liste">
+                        
+                            
+<article id="post-27093" class="une-actu clearfix item post-27093 post type-post status-publish format-standard has-post-thumbnail hentry category-actualites" itemscope itemtype="http://schema.org/Article">
+
+    <div class="entry-content news bloc_article">
+        <a class="entry-link" href="https://www.net-concept.fr/actualites/donnez-un-nouveau-souffle-a-votre-identite-digitale-pour-2026/" title="En savoir plus sur : Donnez un nouveau souffle à votre identité digitale pour 2026" itemprop="url" rel="bookmark">
+                            <div class="entry-img image">
+                    <img width="396" height="298" src="https://www.net-concept.fr/wp-content/uploads/collegues-serieux-discutant-du-projet-et-utilisant-un-ordinateur-portable-ensemble-396x298.jpg" class="attachment-vignette_actu_home_396x298 size-vignette_actu_home_396x298 wp-post-image" alt="" title="Donnez un nouveau souffle à votre identité digitale pour 2026" itemprop="image" decoding="async" />                </div>
+                            <div class="entry-text bloc_texte">
+                <div class="cat_date">
+                    <div class="category">
+                        Actualités                    </div>
+                                            <div class="entry-meta date">
+                            15/12/2025                        </div><!-- .entry-meta -->
+                    
+                </div>
+                <div class="entry-title titre" itemprop="name">Donnez un nouveau souffle à votre identité digitale pour 2026</div>
+
+            </div>
+        </a>
+    </div><!-- .entry-content -->
+
+</article><!-- #post-27093 -->
+
+
+<article id="post-27074" class="une-actu clearfix item post-27074 post type-post status-publish format-standard has-post-thumbnail hentry category-actualites" itemscope itemtype="http://schema.org/Article">
+
+    <div class="entry-content news bloc_article">
+        <a class="entry-link" href="https://www.net-concept.fr/actualites/je-veux-changer-limage-de-mon-entreprise-en-2026-je-prepare-ma-nouvelle-identite-visuelle-maintenant/" title="En savoir plus sur : Je veux changer l’image de mon entreprise en 2026 : je prépare ma nouvelle identité visuelle maintenant !" itemprop="url" rel="bookmark">
+                            <div class="entry-img image">
+                    <img width="396" height="298" src="https://www.net-concept.fr/wp-content/uploads/nature-morte-du-bureau-de-conception-graphique-396x298.jpg" class="attachment-vignette_actu_home_396x298 size-vignette_actu_home_396x298 wp-post-image" alt="" title="Je veux changer l’image de mon entreprise en 2026 : je prépare ma nouvelle identité visuelle maintenant !" itemprop="image" decoding="async" loading="lazy" />                </div>
+                            <div class="entry-text bloc_texte">
+                <div class="cat_date">
+                    <div class="category">
+                        Actualités                    </div>
+                                            <div class="entry-meta date">
+                            24/11/2025                        </div><!-- .entry-meta -->
+                    
+                </div>
+                <div class="entry-title titre" itemprop="name">Je veux changer l’image de mon entreprise en 2026 : je prépare ma nouvelle identité visuelle maintenant !</div>
+
+            </div>
+        </a>
+    </div><!-- .entry-content -->
+
+</article><!-- #post-27074 -->
+
+
+<article id="post-27035" class="une-actu clearfix item post-27035 post type-post status-publish format-standard has-post-thumbnail hentry category-actualites" itemscope itemtype="http://schema.org/Article">
+
+    <div class="entry-content news bloc_article">
+        <a class="entry-link" href="https://www.net-concept.fr/actualites/je-veux-refondre-mon-site-web-comment-ca-se-passe-chez-net-concept/" title="En savoir plus sur : Je veux refondre mon site web : comment ça se passe chez Net Concept ?" itemprop="url" rel="bookmark">
+                            <div class="entry-img image">
+                    <img width="396" height="298" src="https://www.net-concept.fr/wp-content/uploads/10590-1-396x298.jpg" class="attachment-vignette_actu_home_396x298 size-vignette_actu_home_396x298 wp-post-image" alt="" title="Je veux refondre mon site web : comment ça se passe chez Net Concept ?" itemprop="image" decoding="async" loading="lazy" />                </div>
+                            <div class="entry-text bloc_texte">
+                <div class="cat_date">
+                    <div class="category">
+                        Actualités                    </div>
+                                            <div class="entry-meta date">
+                            29/10/2025                        </div><!-- .entry-meta -->
+                    
+                </div>
+                <div class="entry-title titre" itemprop="name">Je veux refondre mon site web : comment ça se passe chez Net Concept ?</div>
+
+            </div>
+        </a>
+    </div><!-- .entry-content -->
+
+</article><!-- #post-27035 -->
+
+                    </div>
+
+                </div>
+            </div><!-- #content -->
+
+        </div>
+
+</article>
+
+</div><!-- #page -->
+<footer id="colophon" role="contentinfo">
+    <div class="footer_bas">
+    <div class="taille_grille">
+        <div class="texte">
+            		<!-- not cached-link-it-widget --><section id="netconcept_link_it-27" class="widget widget_netconcept_link_it"><div><div id="pl-13243"  class="panel-layout" ><div id="pg-13243-0"  class="panel-grid panel-has-style taille_grille-nc-wrap" ><div class="taille_grille panel-row-style panel-row-style-for-13243-0" ><div id="pgc-13243-0-0"  class="panel-grid-cell" ><div id="panel-13243-0-0-0" class="so-panel widget widget_sow-editor panel-first-child panel-last-child" data-index="0" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p><img loading="lazy" decoding="async" class="alignnone size-full wp-image-24939" src="https://www.net-concept.fr/wp-content/uploads/Composant-42-–-7.svg" alt="" width="210" height="43" /></p>
+</div>
+</div></div></div><div id="pgc-13243-0-1"  class="panel-grid-cell" ><div id="panel-13243-0-1-0" class="so-panel widget widget_sow-editor panel-first-child panel-last-child" data-index="1" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p>Note Google pour l'ensemble de nos agences : <!--cached score global-->4.5/5 <i class="fas fa-star" style="color: gold;"></i><i class="fas fa-star" style="color: gold;"></i><i class="fas fa-star" style="color: gold;"></i><i class="fas fa-star" style="color: gold;"></i><i class="fas fa-star-half-alt" style="color: gold;"></i></p>
+</div>
+</div></div></div></div></div><div id="pg-13243-1"  class="panel-grid panel-has-style bloc_top_footer-nc-wrap taille_grille-nc-wrap" ><div class="bloc_top_footer taille_grille panel-row-style panel-row-style-for-13243-1" ><div id="pgc-13243-1-0"  class="panel-grid-cell" ><div id="panel-13243-1-0-0" class="so-panel widget widget_siteorigin-panels-builder panel-first-child panel-last-child" data-index="2" ><div id="pl-w6876642b2ed3b"  class="panel-layout" ><div id="pg-w6876642b2ed3b-0"  class="panel-grid panel-has-style bloc_ffoter_adresse-nc-wrap" ><div class="bloc_ffoter_adresse panel-row-style panel-row-style-for-w6876642b2ed3b-0" ><div id="pgc-w6876642b2ed3b-0-0"  class="panel-grid-cell" ><div id="panel-w6876642b2ed3b-0-0-0" class="so-panel widget widget_sow-editor panel-first-child panel-last-child" data-index="0" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p><a href="https://www.net-concept.fr/agence-web/angers/"><strong>Agence web Angers</strong></a><br />
+9 rue Grandet<br />
+49100 Angers<br />
+<a class="clic-tel-contact-angers" href="tel:02 41 22 00 26">02 41 22 00 26</a><br />
+<a class="clic-mail-contact-angers" href="mailto:contact@net-concept.fr">contact@net-concept.fr</a></p>
+</div>
+</div></div></div><div id="pgc-w6876642b2ed3b-0-1"  class="panel-grid-cell" ><div id="panel-w6876642b2ed3b-0-1-0" class="so-panel widget widget_sow-editor panel-first-child panel-last-child" data-index="1" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p><a href="https://www.net-concept.fr/agence-web/nantes/"><strong>Agence web Nantes</strong></a><br />
+17, rue Océane<br />
+44803 Saint Herblain<br />
+<a class="clic-tel-contact-nantes" href="tel:02 85 52 84 70">02 85 52 84 70</a><br />
+<a class="clic-mail-contact-nantes" href="mailto:contact@net-concept.fr">contact@net-concept.fr</a></p>
+</div>
+</div></div></div><div id="pgc-w6876642b2ed3b-0-2"  class="panel-grid-cell" ><div id="panel-w6876642b2ed3b-0-2-0" class="so-panel widget widget_sow-editor panel-first-child panel-last-child" data-index="2" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p><a href="https://www.net-concept.fr/agence-web/le-mans/"><strong>Agence web Le Mans</strong></a><br />
+75 boulevard Oyon<br />
+72000 Le Mans<br />
+<a class="clic-tel-contact-le_mans" href="tel:02 41 22 00 26">02 41 22 00 26</a><br />
+<a class="clic-mail-contact-le_mans" href="mailto:contact@net-concept.fr">contact@net-concept.fr</a></p>
+</div>
+</div></div></div><div id="pgc-w6876642b2ed3b-0-3"  class="panel-grid-cell" ><div id="panel-w6876642b2ed3b-0-3-0" class="so-panel widget widget_sow-editor panel-first-child panel-last-child" data-index="3" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p><a href="https://www.net-concept.fr/agence-web/rennes/"><strong>Agence web Rennes</strong></a><br />
+11, rue du bois de Soeuvres<br />
+35770 Vern-sur-Seiche<br />
+<a class="clic-tel-contact-rennes" href="tel:02 41 22 00 26">02 41 22 00 26</a><br />
+<a class="clic-mail-contact-rennes" href="mailto:contact@net-concept.fr">contact@net-concept.fr</a></p>
+</div>
+</div></div></div><div id="pgc-w6876642b2ed3b-0-4"  class="panel-grid-cell" ><div id="panel-w6876642b2ed3b-0-4-0" class="so-panel widget widget_sow-editor panel-first-child" data-index="4" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p><strong>Suivre notre actualité</strong></p>
+</div>
+</div></div><div id="panel-w6876642b2ed3b-0-4-1" class="so-panel widget widget_sow-editor panel-last-child" data-index="5" ><div class="bloc_reseaux_sociaux panel-widget-style panel-widget-style-for-w6876642b2ed3b-0-4-1" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p><a href="https://www.instagram.com/agence_netconcept/" target="_blank" rel="noopener" title='instagram'><img loading="lazy" decoding="async" class="alignnone size-full wp-image-24941" src="https://www.net-concept.fr/wp-content/uploads/instagram.svg" alt="" width="18" height="18" /></a></p>
+<p><a href="https://fr.linkedin.com/company/net-concept" target="_blank" rel="noopener" title="linkedin"><img loading="lazy" decoding="async" class="alignnone size-full wp-image-24940" src="https://www.net-concept.fr/wp-content/uploads/linkedin.svg" alt="" width="16" height="16" /></a></p>
+</div>
+</div></div></div></div></div></div></div></div></div></div></div><div id="pg-13243-2"  class="panel-grid panel-has-style taille_grille-nc-wrap" ><div class="taille_grille panel-row-style panel-row-style-for-13243-2" ><div id="pgc-13243-2-0"  class="panel-grid-cell panel-grid-cell-mobile-last" ><div id="panel-13243-2-0-0" class="so-panel widget widget_sow-editor panel-first-child panel-last-child" data-index="3" ><div class="menu_bas_footer panel-widget-style panel-widget-style-for-13243-2-0-0" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p><a href="https://www.net-concept.fr/mentions-legales/">Mentions Légales</a>   <a href="https://www.net-concept.fr/plan-du-site/">Plan du site</a>  <a href="https://www.net-concept.fr/politique-de-confidentialite/">Politique de confidentialité</a>  <span class="open-nc-rgpd"><a href="#">Gestion des cookies</a>  </span></p>
+</div>
+</div></div></div></div><div id="pgc-13243-2-1"  class="panel-grid-cell panel-grid-cell-empty" ></div></div></div></div></div></section><!-- not cached-link-it-widget -->        </div>
+    </div>
+    </div>
+</div>
+
+</footer><!-- #colophon -->
+</div><!-- #decor -->
+</div><!-- #fond_etendu -->
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wordpress/wp-*.php","/wordpress/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hypnose/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<style media="all" id="siteorigin-panels-layouts-footer">/* Layout w6876642b2ed3b */ #pgc-w6876642b2ed3b-0-0 , #pgc-w6876642b2ed3b-0-1 , #pgc-w6876642b2ed3b-0-2 , #pgc-w6876642b2ed3b-0-3 , #pgc-w6876642b2ed3b-0-4 { width:20%;width:calc(20% - ( 0.8 * 30px ) ) } #pl-w6876642b2ed3b #panel-w6876642b2ed3b-0-0-0 , #pl-w6876642b2ed3b #panel-w6876642b2ed3b-0-1-0 , #pl-w6876642b2ed3b #panel-w6876642b2ed3b-0-2-0 { margin:0px 0px 20px 0px } #pl-w6876642b2ed3b .so-panel , #pl-w6876642b2ed3b .so-panel:last-of-type { margin-bottom:0px } #pg-w6876642b2ed3b-0> .panel-row-style { padding:0px 0px 60px 0px } #pg-w6876642b2ed3b-0.panel-has-style > .panel-row-style, #pg-w6876642b2ed3b-0.panel-no-style { -webkit-align-items:flex-start;align-items:flex-start } @media (max-width:900px){ #pg-w6876642b2ed3b-0.panel-no-style, #pg-w6876642b2ed3b-0.panel-has-style > .panel-row-style, #pg-w6876642b2ed3b-0 { -webkit-flex-direction:column;-ms-flex-direction:column;flex-direction:column } #pg-w6876642b2ed3b-0 > .panel-grid-cell , #pg-w6876642b2ed3b-0 > .panel-row-style > .panel-grid-cell { width:100%;margin-right:0 } #pgc-w6876642b2ed3b-0-0 , #pgc-w6876642b2ed3b-0-1 , #pgc-w6876642b2ed3b-0-2 , #pgc-w6876642b2ed3b-0-3 { margin-bottom:30px } #pl-w6876642b2ed3b .panel-grid-cell { padding:0 } #pl-w6876642b2ed3b .panel-grid .panel-grid-cell-empty { display:none } #pl-w6876642b2ed3b .panel-grid .panel-grid-cell-mobile-last { margin-bottom:0px }  } /* Layout 13243 */ #pgc-13243-0-0 , #pgc-13243-0-1 { width:50%;width:calc(50% - ( 0.5 * 30px ) ) } #pg-13243-0 { margin-bottom:45px } #pgc-13243-1-0 { width:100%;width:calc(100% - ( 0 * 30px ) ) } #pg-13243-1 , #pl-13243 .so-panel , #pl-13243 .so-panel:last-of-type { margin-bottom:0px } #pgc-13243-2-0 { width:70%;width:calc(70% - ( 0.3 * 30px ) ) } #pgc-13243-2-1 { width:30%;width:calc(30% - ( 0.7 * 30px ) ) } #pg-13243-0.panel-has-style > .panel-row-style, #pg-13243-0.panel-no-style { -webkit-align-items:center;align-items:center } #pg-13243-1.panel-has-style > .panel-row-style, #pg-13243-1.panel-no-style , #pg-13243-2.panel-has-style > .panel-row-style, #pg-13243-2.panel-no-style { -webkit-align-items:flex-start;align-items:flex-start } @media (max-width:900px){ #pg-13243-0.panel-no-style, #pg-13243-0.panel-has-style > .panel-row-style, #pg-13243-0 , #pg-13243-1.panel-no-style, #pg-13243-1.panel-has-style > .panel-row-style, #pg-13243-1 , #pg-13243-2.panel-no-style, #pg-13243-2.panel-has-style > .panel-row-style, #pg-13243-2 { -webkit-flex-direction:column;-ms-flex-direction:column;flex-direction:column } #pg-13243-0 > .panel-grid-cell , #pg-13243-0 > .panel-row-style > .panel-grid-cell , #pg-13243-1 > .panel-grid-cell , #pg-13243-1 > .panel-row-style > .panel-grid-cell , #pg-13243-2 > .panel-grid-cell , #pg-13243-2 > .panel-row-style > .panel-grid-cell { width:100%;margin-right:0 } #pgc-13243-0-0 , #pgc-13243-2-0 { margin-bottom:30px } #pl-13243 .panel-grid-cell { padding:0 } #pl-13243 .panel-grid .panel-grid-cell-empty { display:none } #pl-13243 .panel-grid .panel-grid-cell-mobile-last { margin-bottom:0px }  } </style><link rel='stylesheet' id='siteorigin-panels-front-css' href='https://www.net-concept.fr/wp-content/plugins/siteorigin-panels/css/front-flex.min.css?ver=2.33.4' type='text/css' media='all' />
+<script type="text/javascript" src="https://www.net-concept.fr/wordpress/wp-includes/js/comment-reply.min.js?ver=a2641d371d735d4eca1c31e5ca4e0b25" id="comment-reply-js" async="async" data-wp-strategy="async" fetchpriority="low"></script>
+<script type="text/javascript" id="juiz_sps_scripts-js-extra">
+/* <![CDATA[ */
+var jsps = {"modalLoader":"\u003Cimg src=\"https://www.net-concept.fr/wp-content/plugins/juiz-social-post-sharer/assets/img/loader.svg\" height=\"22\" width=\"22\" alt=\"\"\u003E","modalEmailTitle":"Partager par e-mail","modalEmailInfo":"Promis, les e-mails ne sont pas stock\u00e9s\u00a0!","modalEmailNonce":"35201cb60a","clickCountNonce":"de0803d8d8","getCountersNonce":"1d0cc1191c","ajax_url":"https://www.net-concept.fr/wordpress/wp-admin/admin-ajax.php","modalEmailName":"Votre nom","modalEmailAction":"https://www.net-concept.fr/wordpress/wp-admin/admin-ajax.php","modalEmailYourEmail":"Votre e-mail","modalEmailFriendEmail":"E-mail de destinataire(s)","modalEmailMessage":"Message personnel","modalEmailOptional":"facultatif","modalEmailMsgInfo":"Un lien vers l\u2019article est ajout\u00e9 automatiquement au message.","modalEmailSubmit":"Envoyer ce post","modalRecipientNb":"1 destinataire","modalRecipientNbs":"{number} destinataires","modalEmailFooter":"Service gratuit par \u003Ca href=\"https://wordpress.org/plugins/juiz-social-post-sharer/\" target=\"_blank\"\u003ENobs \u2022 Share Plugin\u003C/a\u003E","modalClose":"Fermer","modalErrorGeneric":"D\u00e9sol\u00e9 on dirait que nous avons une erreur de notre c\u00f4t\u00e9\u2026"};
+//# sourceURL=juiz_sps_scripts-js-extra
+/* ]]> */
+</script>
+<script defer type="text/javascript" src="https://www.net-concept.fr/wp-content/plugins/juiz-social-post-sharer/assets/js/juiz-social-post-sharer.min.js?ver=2.3.4" id="juiz_sps_scripts-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/plugins/wp-show-more/wpsm-script.js?ver=1.0.1" id="sm-script-js"></script>
+<script type="text/javascript" id="dlm-xhr-js-extra">
+/* <![CDATA[ */
+var dlmXHRtranslations = {"error":"Une erreur s\u2019est produite lors de la tentative de t\u00e9l\u00e9chargement du fichier. Veuillez r\u00e9essayer.","not_found":"Le t\u00e9l\u00e9chargement n\u2019existe pas.","no_file_path":"Aucun chemin de fichier d\u00e9fini.","no_file_paths":"Aucun chemin de fichier sp\u00e9cifi\u00e9.","filetype":"Le t\u00e9l\u00e9chargement n\u2019est pas autoris\u00e9 pour ce type de fichier.","file_access_denied":"Acc\u00e8s refus\u00e9 \u00e0 ce fichier.","access_denied":"Acc\u00e8s refus\u00e9. Vous n\u2019avez pas les droits pour t\u00e9l\u00e9charger ce fichier.","security_error":"Something is wrong with the file path.","file_not_found":"Fichier introuvable."};
+//# sourceURL=dlm-xhr-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" id="dlm-xhr-js-before">
+/* <![CDATA[ */
+const dlmXHR = {"xhr_links":{"class":["download-link","download-button"]},"prevent_duplicates":true,"ajaxUrl":"https:\/\/www.net-concept.fr\/wordpress\/wp-admin\/admin-ajax.php"}; dlmXHRinstance = {}; const dlmXHRGlobalLinks = "https://www.net-concept.fr/download/"; const dlmNonXHRGlobalLinks = []; dlmXHRgif = "https://www.net-concept.fr/wordpress/wp-includes/images/spinner.gif"; const dlmXHRProgress = "1"
+//# sourceURL=dlm-xhr-js-before
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/plugins/download-monitor/assets/js/dlm-xhr.min.js?ver=5.1.6" id="dlm-xhr-js"></script>
+<script type="text/javascript" id="rocket-browser-checker-js-after">
+/* <![CDATA[ */
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+//# sourceURL=rocket-browser-checker-js-after
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket-preload-links-js-extra">
+/* <![CDATA[ */
+var RocketPreloadLinksConfig = {"excludeUris":"/nc-admin/|/conception-site-web-angers/|/agence-web/angers/|/(?:.+/)?feed(?:/(?:.+/?)?)?$|/(?:.+/)?embed/|/(index.php/)?(.*)wp-json(/.*|$)|/refer/|/go/|/recommend/|/recommends/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"https://www.net-concept.fr","onHoverDelay":"100","rateThrottle":"3"};
+//# sourceURL=rocket-preload-links-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket-preload-links-js-after">
+/* <![CDATA[ */
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+
+//# sourceURL=rocket-preload-links-js-after
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket_lazyload_css-js-extra">
+/* <![CDATA[ */
+var rocket_lazyload_css_data = {"threshold":"300"};
+//# sourceURL=rocket_lazyload_css-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket_lazyload_css-js-after">
+/* <![CDATA[ */
+!function o(n,c,a){function u(t,e){if(!c[t]){if(!n[t]){var r="function"==typeof require&&require;if(!e&&r)return r(t,!0);if(s)return s(t,!0);throw(e=new Error("Cannot find module '"+t+"'")).code="MODULE_NOT_FOUND",e}r=c[t]={exports:{}},n[t][0].call(r.exports,function(e){return u(n[t][1][e]||e)},r,r.exports,o,n,c,a)}return c[t].exports}for(var s="function"==typeof require&&require,e=0;e<a.length;e++)u(a[e]);return u}({1:[function(e,t,r){"use strict";{const c="undefined"==typeof rocket_pairs?[]:rocket_pairs,a=(("undefined"==typeof rocket_excluded_pairs?[]:rocket_excluded_pairs).map(t=>{var e=t.selector;document.querySelectorAll(e).forEach(e=>{e.setAttribute("data-rocket-lazy-bg-"+t.hash,"excluded")})}),document.querySelector("#wpr-lazyload-bg-container"));var o=rocket_lazyload_css_data.threshold||300;const u=new IntersectionObserver(e=>{e.forEach(t=>{t.isIntersecting&&c.filter(e=>t.target.matches(e.selector)).map(t=>{var e;t&&((e=document.createElement("style")).textContent=t.style,a.insertAdjacentElement("afterend",e),t.elements.forEach(e=>{u.unobserve(e),e.setAttribute("data-rocket-lazy-bg-"+t.hash,"loaded")}))})})},{rootMargin:o+"px"});function n(){0<(0<arguments.length&&void 0!==arguments[0]?arguments[0]:[]).length&&c.forEach(t=>{try{document.querySelectorAll(t.selector).forEach(e=>{"loaded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&"excluded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&(u.observe(e),(t.elements||=[]).push(e))})}catch(e){console.error(e)}})}n(),function(){const r=window.MutationObserver;return function(e,t){if(e&&1===e.nodeType)return(t=new r(t)).observe(e,{attributes:!0,childList:!0,subtree:!0}),t}}()(document.querySelector("body"),n)}},{}]},{},[1]);
+//# sourceURL=rocket_lazyload_css-js-after
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/jquery.fullPage.min.js?ver=1.3.1" id="jquery-fullPage-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wordpress/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wordpress/wp-includes/js/jquery/ui/accordion.min.js?ver=1.13.3" id="jquery-ui-accordion-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/jquery.fancybox.min.js?ver=1.3.4" id="jquery-fancybox-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/ios-orientationchange-fix.js?ver=1.0" id="jquery-ios-orientationchange-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/jquery.swipebox.min.js?ver=1.4.6" id="jquery-swipebox-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/jquery.flexslider.min.js?ver=2.2.0" id="jquery-flexslider-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/libs/select2/select2.min.js?ver=4.1.0-rc.0" id="jquery-select2-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/swiper.min.js?ver=1.0.0" id="jquery-swiper-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/jquery.fitvids.min.js?ver=1.0" id="jquery-fitvids-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/jquery.lazyload.min.js?ver=1.8.4" id="jquery-lazyload-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/isotope.pkgd.min.js?ver=2.2" id="jquery-isotope-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/packery-mode.pkgd.min.js?ver=1.1.3" id="jquery-isotope-p-js"></script>
+<script type="text/javascript" src="//ajax.aspnetcdn.com/ajax/jquery.validate/1.14.0/jquery.validate.min.js?ver=1.14.0" id="jquery-validate-js"></script>
+<script type="text/javascript" src="//ajax.aspnetcdn.com/ajax/jquery.validate/1.14.0/localization/messages_fr.js?ver=1.14.0" id="jquery-validate-fr-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/jquery.modal.js?ver=0.6.0" id="jquery-modal-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/jquery.tooltipster.min.js?ver=3.0" id="jquery-tooltipster-js"></script>
+<script type="text/javascript" src="https://www.net-concept.fr/wp-content/themes/hypnose/js/scripts.min.js?ver=1707833985" id="nc-script-js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.net-concept.fr/wordpress/wp-includes/js/wp-emoji-release.min.js?ver=a2641d371d735d4eca1c31e5ca4e0b25"}}
+</script>
+<script type="module">
+/* <![CDATA[ */
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://www.net-concept.fr/wordpress/wp-includes/js/wp-emoji-loader.min.js
+/* ]]> */
+</script>
+<!-- RGPD Inserted TAG for nc_service_custom_1 --><nc-rgpd class="nc_service_custom_1-canvas" data-pos="footer"></nc-rgpd><!-- /RGPD Inserted TAG for nc_service_custom_1 --><!-- RGPD Inserted TAG for nc_service_matomo_3 --><nc-rgpd class="nc_service_matomo_3-canvas" data-pos="footer"></nc-rgpd><!-- /RGPD Inserted TAG for nc_service_matomo_3 --><!-- RGPD Inserted TAG for nc_service_matomo_tag_manager_4 --><nc-rgpd class="nc_service_matomo_tag_manager_4-canvas" data-pos="footer"></nc-rgpd><!-- /RGPD Inserted TAG for nc_service_matomo_tag_manager_4 --><script>window.lazyLoadOptions={elements_selector:"iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}};window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://www.net-concept.fr/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script></body>
+</html>
+
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me -->
